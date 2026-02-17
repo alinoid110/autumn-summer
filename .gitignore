@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Входные/выходные изображения
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+!example.jpg
+!test_data/
+!examples/
+
+# Результаты работы программы
+Summer.jpg
+Autumn.jpg
+output/
+results/
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Проект-специфичные
+config_local.py
+*.secret
