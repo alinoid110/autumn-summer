@@ -17,6 +17,7 @@
 
 # Клонируем репозиторий
 git clone https://github.com/alinoid110/autumn-summer.git
+
 cd season-changer
 
 # Устанавливаем зависимости
@@ -26,6 +27,7 @@ pip install opencv-python numpy
 
 # Поместите исходные фотографии в папку со скриптом:
 Photo1.jpg — летний пейзаж с клёнами
+
 Photo2.jpg — осенний пейзаж с клёнами
 
 # Запустите программу:
@@ -34,4 +36,5 @@ python converter_ autumn_summer.py
 # Результат:
 
 Summer.jpg — осеннее фото, превращённое в летнее
+
 Autumn.jpg — летнее фото, превращённое в осеннее
